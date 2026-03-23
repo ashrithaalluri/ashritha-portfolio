@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashritha A | Portfolio</title>
+    <meta
+      name="description"
+      content="Ashritha A, MCA student from Karnataka, India. Portfolio featuring projects, education, skills, and contact."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="Go to hero section">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          <span class="brand-text">Ashritha A</span>
+        </a>
+
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" data-menu-button>
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" aria-label="Primary navigation" data-nav>
+          <ul class="nav-list" data-nav-list>
+            <li><a class="nav-link" href="#hero">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#education">Education</a></li>
+            <li><a class="nav-link" href="#achievements">Achievements</a></li>
+            <li><a class="nav-link" href="#certifications">Certifications</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="section hero-section" data-reveal>
+        <div class="hero-bg" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="blob blob-3"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="hero-badge">
+              MCA Student | Aspiring Software Developer
+            </p>
+            <h1 class="hero-title">Ashritha A</h1>
+            <p class="hero-tagline">
+              Passionate about building smart and efficient applications.
+            </p>
+            <p class="hero-intro">
+              I build <span class="text-highlight">practical</span> software and
+              data-driven solutions that help people make better decisions.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects" data-scroll>
+                View Projects
+              </a>
+              <a class="btn btn-ghost" href="#contact" data-scroll>
+                Contact Me
+              </a>
+              <a class="btn btn-ghost" href="Ashritha A_Resume.pdf" download>
+                Download Resume
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-pill">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Karnataka, India</span>
+              </div>
+              <div class="meta-pill">
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">Software + Data Analytics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-card hero-profile-card" aria-label="Profile summary card">
+            <img
+              class="hero-profile-img profile-card-img"
+              src="profile.jpg"
+              alt="Ashritha A profile photo"
+              loading="lazy"
+            />
+            <h3 class="profile-card-name">Ashritha A</h3>
+            <p class="profile-card-subtitle">MCA Student | Software Developer</p>
+            <p class="profile-card-location">Amity University Bengaluru</p>
+            <div class="profile-card-tags" aria-label="Skills">
+              <span class="skill-pill">Web Apps</span>
+              <span class="skill-pill">Web Development</span>
+              <span class="skill-pill">Software Development</span>
+              <span class="skill-pill">Data Analysis</span>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Quick summary card">
+            <div class="hero-card-inner">
+              <h2 class="hero-card-title">What I build</h2>
+              <ul class="hero-card-list">
+                <li>AI & ML-powered solutions</li>
+                <li>Backend systems & databases</li>
+                <li>Practical apps that solve real problems</li>
+              </ul>
+
+              <div class="hero-card-actions">
+                <a
+                  class="icon-link"
+                  href="https://github.com/ashrithaalluri"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label="GitHub"
+                  title="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.61-3.37-1.38-3.37-1.38-.45-1.17-1.11-1.48-1.11-1.48-.91-.64.07-.63.07-.63 1 .07 1.52 1.05 1.52 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.1 0-1.13.39-2.05 1.03-2.77-.1-.26-.45-1.33.1-2.77 0 0 .84-.27 2.75 1.05.8-.23 1.65-.34 2.5-.34s1.7.11 2.5.34c1.9-1.32 2.75-1.05 2.75-1.05.55 1.44.2 2.51.1 2.77.64.72 1.03 1.64 1.03 2.77 0 3.97-2.35 4.83-4.58 5.09.36.32.68.95.68 1.92 0 1.38-.01 2.5-.01 2.84 0 .27.18.6.69.49 3.97-1.36 6.83-5.19 6.83-9.71C22 6.58 17.52 2 12 2z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  class="icon-link"
+                  href="https://linkedin.com/in/ashritha-a-197198291"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0.5 8.5h4V23h-4V8.5zm8 0h3.83v1.78h.05c.53-1 1.83-2.06 3.76-2.06 4.02 0 4.76 2.65 4.76 6.1V23h-4v-6.93c0-1.65-.03-3.78-2.3-3.78-2.3 0-2.65 1.8-2.65 3.66V23h-4V8.5z"
+                    />
+                  </svg>
+                </a>
+                <a
+                  class="icon-link"
+                  href="mailto:ashritha052@gmail.com"
+                  aria-label="Email"
+                  title="Email"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path
+                      d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About</h2>
+            <p class="section-subtitle">
+              MCA student with strong foundations in programming, database management, and software development.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-subgrid" aria-label="About subsections">
+              <div class="card card-hoverable">
+                <h3 class="card-title">Interests</h3>
+                <ul class="about-list">
+                  <li>Software Development</li>
+                  <li>AI</li>
+                  <li>Data Analytics</li>
+                </ul>
+              </div>
+
+              <div class="card card-hoverable">
+                <h3 class="card-title">Hobbies</h3>
+                <ul class="about-list">
+                  <li>Learning new technologies</li>
+                  <li>Designing</li>
+                  <li>Problem solving</li>
+                </ul>
+              </div>
+
+              <div class="card card-hoverable">
+                <h3 class="card-title">Languages</h3>
+                <ul class="about-list">
+                  <li>English</li>
+                  <li>Telugu</li>
+                  <li>Kannada</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="stats-grid" aria-label="Highlights">
+              <div class="stat">
+                <div class="stat-value">9.2</div>
+                <div class="stat-label">MCA CGPA</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">9.2</div>
+                <div class="stat-label">BCA CGPA</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">AI</div>
+                <div class="stat-label">ML & Analytics</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">Full Stack</div>
+                <div class="stat-label">Web Development</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">Academic background and achievements.</p>
+          </div>
+
+          <div class="timeline" role="list">
+            <article class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="card-title">
+                  MCA - Amity University Bengaluru
+                </h3>
+                <p class="card-text">CGPA: <strong>9.2</strong></p>
+              </div>
+            </article>
+
+            <article class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="card-title">
+                  BCA - ASM College Ballari
+                </h3>
+                <p class="card-text">CGPA: <strong>9.2</strong></p>
+              </div>
+            </article>
+
+            <article class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="card-title">
+                  Pre-University (PCMB) - Smt Y Janatharani PU College, Vidyanagar,
+                  Gangavathi, Koppal
+                </h3>
+                <p class="card-text">
+                  Percentage: <strong>76.9%</strong>
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item" role="listitem">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h3 class="card-title">
+                  SSLC - Swamy Vivekananda Public School, Sriramnagar
+                </h3>
+                <p class="card-text">
+                  Percentage: <strong>79.04%</strong>
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements -->
+      <section id="achievements" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Achievements</h2>
+            <p class="section-subtitle">Highlights that reflect my academic journey.</p>
+          </div>
+
+          <div class="achievements-grid">
+            <article class="achievement-card card card-hoverable">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                  <path
+                    d="M17 2H7v2H5a2 2 0 0 0-2 2v4c0 3 2.7 5.2 6 5v5h6v-5c3.3.2 6-2 6-5V6a2 2 0 0 0-2-2h-2V2zm-2 20H9v-4h6v4z"
+                  />
+                  <path d="M7 4h10v6c0 2.2-1.8 4-4 4s-4-1.8-4-4V4z" />
+                </svg>
+              </div>
+              <h3 class="achievement-title">Recognition & Awards</h3>
+              <p class="card-text">Received academic awards and recognition.</p>
+            </article>
+
+            <article class="achievement-card card card-hoverable">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                  <path d="M4 4h16v4H4V4zm0 6h16v10H4V10zm4 3h8v2H8v-2z" />
+                </svg>
+              </div>
+              <h3 class="achievement-title">Academic Projects</h3>
+              <p class="card-text">Successfully completed multiple academic projects.</p>
+            </article>
+
+            <article class="achievement-card card card-hoverable">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                  <path d="M12 2l2.39 6.89H22l-5.55 4.06L18.8 20 12 15.9 5.2 20l2.35-7.05L2 8.89h7.61L12 2z" />
+                </svg>
+              </div>
+              <h3 class="achievement-title">Consistent Performance</h3>
+              <p class="card-text">Maintained consistent academic performance.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">A quick look at my certifications.</p>
+          </div>
+
+          <div class="cert-grid">
+            <article class="cert-card card card-hoverable">
+              <div class="cert-content">
+                <div class="cert-thumb">
+                  <img
+                    src="./certificate2.jpg"
+                    alt="Distributed Operating Systems certificate"
+                    loading="lazy"
+                  />
+                </div>
+
+                <h3 class="cert-title">Distributed Operating Systems</h3>
+                <p class="cert-desc">
+                  Fundamentals of distributed systems, including communication, coordination, and
+                  fault tolerance concepts.
+                </p>
+
+                <button
+                  class="btn btn-primary btn-small cert-view-btn"
+                  type="button"
+                  data-zoom-image="./certificate2.jpg"
+                  data-zoom-title="Distributed Operating Systems"
+                  aria-label="View Distributed Operating Systems certificate"
+                >
+                  View Certificate
+                </button>
+              </div>
+            </article>
+
+            <article class="cert-card card card-hoverable">
+              <div class="cert-content">
+                <div class="cert-thumb">
+                  <img
+                    src="./certificate3.jpg"
+                    alt="Internship certificate"
+                    loading="lazy"
+                  />
+                </div>
+
+                <h3 class="cert-title">Internship Certificate</h3>
+                <p class="cert-desc">
+                  Recognition for successful completion of an internship and practical contributions in
+                  a real development environment.
+                </p>
+
+                <button
+                  class="btn btn-primary btn-small cert-view-btn"
+                  type="button"
+                  data-zoom-image="./certificate3.jpg"
+                  data-zoom-title="Internship Certificate"
+                  aria-label="View Internship Certificate"
+                >
+                  View Certificate
+                </button>
+              </div>
+            </article>
+
+            <article class="cert-card card card-hoverable">
+              <div class="cert-content">
+                <div class="cert-thumb">
+                  <img
+                    src="./certificate1.jpg"
+                    alt="C# Programming certificate"
+                    loading="lazy"
+                  />
+                </div>
+
+                <h3 class="cert-title">C# Programming</h3>
+                <p class="cert-desc">
+                  Covers core C# concepts such as OOP, collections, and building maintainable
+                  application logic.
+                </p>
+
+                <button
+                  class="btn btn-primary btn-small cert-view-btn"
+                  type="button"
+                  data-zoom-image="./certificate1.jpg"
+                  data-zoom-title="C# Programming"
+                  aria-label="View C# Programming certificate"
+                >
+                  View Certificate
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">A selection of projects showcasing practical problem solving.</p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-top">
+                <h3 class="project-title">Doctor Appointment System</h3>
+                <span class="chip">Python</span>
+              </div>
+              <p class="project-desc">Python application to book, reschedule, cancel appointments.</p>
+              <div class="project-foot">
+                <span class="muted">Focus: Scheduling workflows</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h3 class="project-title">Smart Support System (Social Stigma)</h3>
+                <span class="chip">AI + Web</span>
+              </div>
+              <p class="project-desc">AI-based system using React, Node.js, MongoDB.</p>
+              <div class="project-foot">
+                <span class="muted">Focus: Intelligent support & data storage</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h3 class="project-title">Smart Fashion Designer (Virtual Try-On)</h3>
+                <span class="chip">ML</span>
+              </div>
+              <p class="project-desc">ML-based outfit recommendation system.</p>
+              <div class="project-foot">
+                <span class="muted">Focus: Recommendations & personalization</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h3 class="project-title">Smart Canteen System</h3>
+                <span class="chip">Android</span>
+              </div>
+              <p class="project-desc">Android app to reduce waiting time in cafeteria.</p>
+              <div class="project-foot">
+                <span class="muted">Focus: Efficient queuing</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">Programming, databases, and core technologies.</p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card skill-card">
+              <h3 class="card-title">Programming</h3>
+              <div class="chips">
+                <span class="chip chip-soft">Python</span>
+                <span class="chip chip-soft">Java</span>
+                <span class="chip chip-soft">C++</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3 class="card-title">Database</h3>
+              <div class="chips">
+                <span class="chip chip-soft">SQL</span>
+                <span class="chip chip-soft">MySQL</span>
+              </div>
+            </div>
+
+            <div class="card skill-card">
+              <h3 class="card-title">Technologies</h3>
+              <div class="chips">
+                <span class="chip chip-soft">Machine Learning</span>
+                <span class="chip chip-soft">Web Development</span>
+                <span class="chip chip-soft">Power BI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="soft-skills-wrap">
+            <div class="card soft-skills-card card-hoverable">
+              <h3 class="card-title">Soft Skills</h3>
+              <ul class="soft-skills-list">
+                <li>Communication</li>
+                <li>Problem Solving</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Critical Thinking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact-section" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Let's connect for opportunities, collaborations, or queries.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="card contact-card card-hoverable">
+              <h3 class="card-title">Email</h3>
+              <p class="card-text">ashritha052@gmail.com</p>
+
+              <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                  <label class="form-label" for="contactName">Name</label>
+                  <input
+                    class="form-input"
+                    id="contactName"
+                    name="name"
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+
+                <div class="form-row">
+                  <label class="form-label" for="contactEmail">Email</label>
+                  <input
+                    class="form-input"
+                    id="contactEmail"
+                    name="email"
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+
+                <div class="form-row">
+                  <label class="form-label" for="contactMessage">Message</label>
+                  <textarea
+                    class="form-textarea"
+                    id="contactMessage"
+                    name="message"
+                    placeholder="Your Message"
+                    required
+                    rows="5"
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn btn-primary btn-small contact-submit" type="submit">
+                    Send Message
+                  </button>
+                </div>
+
+                <div
+                  class="form-alert"
+                  id="contactSuccess"
+                  role="alert"
+                  aria-live="polite"
+                  hidden
+                >
+                  Thank you! Your message has been sent. I will get back to you soon.
+                </div>
+              </form>
+            </div>
+
+            <div class="card contact-card card-hoverable">
+              <h3 class="card-title">GitHub</h3>
+              <p class="card-text">Portfolio repositories & code</p>
+              <a
+                class="btn btn-ghost btn-small"
+                href="https://github.com/ashrithaalluri"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Visit GitHub
+              </a>
+            </div>
+
+            <div class="card contact-card card-hoverable">
+              <h3 class="card-title">LinkedIn</h3>
+              <p class="card-text">Professional profile</p>
+              <a
+                class="btn btn-ghost btn-small"
+                href="https://linkedin.com/in/ashritha-a-197198291"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Visit LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <footer class="footer">
+            <span class="muted">© <span id="year"></span> Ashritha A. Built with care.</span>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- Certificate Zoom Modal -->
+    <div class="image-modal" id="imageModal" aria-hidden="true">
+      <div class="image-modal__backdrop" data-modal-close></div>
+      <div
+        class="image-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Certificate preview"
+      >
+        <button class="image-modal__close" type="button" data-modal-close aria-label="Close preview">
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="image-modal__content">
+          <h3 class="image-modal__title" id="imageModalTitle"></h3>
+          <img class="image-modal__img" id="imageModalImg" alt="Certificate preview" />
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
